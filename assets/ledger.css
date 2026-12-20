@@ -10,3 +10,5 @@ a{color:#8e3727;text-underline-offset:3px}
 footer{border-top:1px solid #a99b89;margin:3rem 0 1.5rem;padding-top:.6rem}
 :focus-visible{outline:2px solid #8e3727;outline-offset:3px}
 .full h1{font-size:clamp(3rem,9vw,6rem);letter-spacing:-.075em}
+
+.links code{overflow-wrap:anywhere;max-width:100%;color:#513f33;background:#eae1d1;padding:.25rem .4rem;border-radius:2px}
