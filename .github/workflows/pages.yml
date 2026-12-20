@@ -26,6 +26,8 @@ jobs:
         run: |
           set -euo pipefail
           node tools/previews.mjs --check
+          node tools/registry.mjs --check
+          node tests/art-assets.mjs
           for file in */index.js; do node --check "$file"; done
           npm ci --ignore-scripts --no-audit --no-fund
           python3 -m http.server 8743 --bind 127.0.0.1 >/tmp/kiln-http.log 2>&1 &
@@ -50,7 +52,9 @@ jobs:
           persist-credentials: false
       - uses: actions/configure-pages@v5
       - name: Collect only browser assets and previews
-        run: node tools/previews.mjs --dist
+        run: |
+          node tools/previews.mjs --dist
+          node tools/registry.mjs --dist
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
