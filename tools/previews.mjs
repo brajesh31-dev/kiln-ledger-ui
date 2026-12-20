@@ -1,6 +1,7 @@
 import {readFile,writeFile,mkdir,copyFile} from 'node:fs/promises';
 const from=(where)=>new URL('../'+where,import.meta.url);
 const cards=JSON.parse(await readFile(from('catalog.json'),'utf8'));
+const sceneAssets=JSON.parse(await readFile(from('assets/scene-assets.json'),'utf8'));
 const mode=process.argv[2]??'';
 if(!['','--check','--dist'].includes(mode))throw new Error('Unknown preview build mode');
 const names=new Set();
@@ -10,7 +11,7 @@ for(const card of cards){
 }
 if(cards.length<1||cards.length>44)throw new Error('Wrong instrument count for this development preview');
 if(mode==='--dist'){
- const paths=['index.html','assets/ledger.css',...cards.flatMap(([s])=>[s+'/index.html',s+'/index.js'])];
+ const paths=['index.html','assets/ledger.css',...cards.flatMap(([s])=>[s+'/index.html',s+'/index.js',...(sceneAssets[s]??[]).map(a=>s+'/'+a)])];
  for(const path of paths){
   const dest=from('dist/'+path);
   await mkdir(new URL('./',dest),{recursive:true});await copyFile(from(path),dest);
@@ -36,7 +37,7 @@ ${scripts.map(s=>'<script type="module" src="'+s+'"></script>').join('\n')}
 }
 const sections=cards.map(([slug,name,category,summary],i)=>`<article class="sheet" id="${slug}"><div class="meta"><span class="accent">Study ${String(i+1).padStart(2,'0')} / ${esc(category)}</span><span>Live instrument</span></div><h2>${esc(name)}</h2><p>${esc(summary)}</p>
 <kiln-${slug}></kiln-${slug}>
-<div class="links"><a href="./${slug}/" aria-label="Full preview: ${esc(name)}">Full preview ↗</a></div></article>`).join('\n');
+<div class="links"><a href="./${slug}/" aria-label="Full preview: ${esc(name)}">Full preview ↗</a><code>npm i @brajesh31-dev/kiln-${slug}</code></div></article>`).join('\n');
 await emit('index.html',`${head('Kiln Ledger · A porcelain instrument library','./',cards.map(([s])=>'./'+s+'/index.js'))}
 <body><main>
 <div class="mast"><span>Workshop ledger / no. 03</span><span>Material studies &nbsp;·&nbsp; Porcelain</span></div>
