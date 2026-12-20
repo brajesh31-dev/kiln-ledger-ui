@@ -1,0 +1,146 @@
+{
+  "studio-cycle": [
+    "scene.webp"
+  ],
+  "correction-slip": [
+    "scene.webp"
+  ],
+  "clasp-frame": [
+    "scene.webp"
+  ],
+  "glaze-blend": [
+    "scene.webp"
+  ],
+  "raking-stand": [
+    "scene.webp"
+  ],
+  "relief-press": [
+    "scene.webp",
+    "scene-mark.webp",
+    "scene-die.webp"
+  ],
+  "sample-drawer": [
+    "scene.webp",
+    "scene-samples.webp"
+  ],
+  "contour-register": [
+    "scene.webp"
+  ],
+  "thickness-caliper": [
+    "scene.webp"
+  ],
+  "tile-grid": [
+    "scene.webp",
+    "scene-tile.webp"
+  ],
+  "stamp-face": [
+    "scene.webp"
+  ],
+  "texture-comb": [
+    "scene.webp"
+  ],
+  "specimen-labels": [
+    "scene.webp"
+  ],
+  "pinboard-order": [
+    "scene.webp",
+    "scene-chips.webp"
+  ],
+  "split-swatch": [
+    "scene.webp",
+    "scene-incised.webp"
+  ],
+  "surface-loupe": [
+    "scene.webp"
+  ],
+  "speckle-sieve": [
+    "scene.webp",
+    "scene-grains.webp"
+  ],
+  "umbra-card": [
+    "scene.webp"
+  ],
+  "stripe-register": [
+    "scene.webp"
+  ],
+  "patina-ledger": [
+    "scene.webp"
+  ],
+  "three-way-palette": [
+    "scene.webp"
+  ],
+  "gloss-arc": [
+    "scene.webp",
+    "scene-tile.webp"
+  ],
+  "crackle-map": [
+    "scene.webp"
+  ],
+  "surface-gauge": [
+    "scene.webp"
+  ],
+  "light-booth": [
+    "scene.webp"
+  ],
+  "phase-bookmarks": [
+    "scene.webp"
+  ],
+  "layer-mask": [
+    "scene.webp"
+  ],
+  "test-strip": [
+    "scene.webp"
+  ],
+  "sample-balance": [
+    "scene.webp"
+  ],
+  "workbench-queue": [
+    "scene.webp"
+  ],
+  "edge-profile": [
+    "scene.webp"
+  ],
+  "batch-stamp": [
+    "scene.webp",
+    "scene-head.webp"
+  ],
+  "pairing-board": [
+    "scene.webp",
+    "scene-chips.webp"
+  ],
+  "tactile-stop": [
+    "scene.webp"
+  ],
+  "contact-sheet": [
+    "scene.webp"
+  ],
+  "note-flag": [
+    "scene.webp"
+  ],
+  "finish-card": [
+    "scene.webp"
+  ],
+  "studio-index": [
+    "scene.webp"
+  ],
+  "date-wheel": [
+    "scene.webp"
+  ],
+  "size-nest": [
+    "scene.webp",
+    "scene-piece.webp"
+  ],
+  "void-counter": [
+    "scene.webp"
+  ],
+  "revision-pair": [
+    "scene.webp"
+  ],
+  "archive-ticket": [
+    "scene.webp",
+    "scene-ticket.webp"
+  ],
+  "edition-wheel": [
+    "scene.webp"
+  ]
+}
