@@ -1,0 +1,17 @@
+const mount=(host)=>{
+const root=host.shadowRoot, q=s=>root.querySelector(s), qa=s=>[...root.querySelectorAll(s)], out=q('output');
+const art=q('.bench img');art.src=new URL('./scene.webp',import.meta.url).href;
+const show=v=>{if(out)out.value=String(v);};
+const emit=detail=>host.dispatchEvent(new CustomEvent('kiln-change',{bubbles:true,composed:true,detail}));
+const on=(selector,event,fn)=>q(selector).addEventListener(event,fn);
+const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
+
+const paint=()=>{const reference=Number(q('select').value),difference=reference-65;q('svg').style.setProperty('--lean',difference*.4+'deg');show(difference===0?'Balanced at 65 g':Math.abs(difference)+' g heavier on '+(difference>0?'reference':'sample')+' side');return {sample:65,reference,difference};};on('select','change',()=>emit(paint()));paint();
+
+};
+class Instrument extends HTMLElement {
+ constructor(){super();this.attachShadow({mode:'open'}).innerHTML="<style>.scale{max-width:26rem;margin:auto}.scale svg{width:100%}.beam{transform-origin:150px 46px;transform:rotate(var(--lean));transition:transform .4s cubic-bezier(.19,.8,.26,1.15)}*{box-sizing:border-box}:host{display:block;color:#33271f}button,input,select{font:.82rem ui-monospace,monospace;color:inherit;min-height:44px;max-width:100%;accent-color:#89583c}:focus-visible{outline:2px solid #8b452d;outline-offset:2px}.controls{display:flex;gap:.5rem;padding:.65rem 0;flex-wrap:wrap}.controls label{display:flex;align-items:center;gap:.4rem;font:.8rem ui-monospace,monospace}.controls input{flex:1;min-width:4.5rem}output{display:block;padding:.3rem 0;font:.8rem ui-monospace,monospace}.bench{position:relative;margin:0;isolation:isolate;overflow:hidden}.bench>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}@media(prefers-reduced-motion:reduce){*{transition:none!important}}.bench{aspect-ratio:3/2}.scale{position:absolute;inset:0}.scale svg{position:absolute;inset:0;width:100%;height:100%}.beam{transform-origin:150px 91px;transform:rotate(var(--lean));transition:transform .42s cubic-bezier(.19,.8,.26,1.15)}.line{stroke:#654722;stroke-width:1.2}</style><div class=\"bench\"><img aria-hidden=\"true\" alt=\"\"><div class=\"scale\"><svg viewBox=\"0 0 300 200\" aria-hidden=\"true\"><defs><linearGradient id=\"brass\" x2=\"0\" y2=\"1\"><stop stop-color=\"#e1c08a\"/><stop offset=\".37\" stop-color=\"#9f7546\"/><stop offset=\".72\" stop-color=\"#6f4928\"/><stop offset=\"1\" stop-color=\"#be9663\"/></linearGradient></defs><g transform=\"translate(0 -4)\"> <g class=\"beam\"><path d=\"M36 91q54-6 114-5t114 5q-56 5-114 5T36 91z\" fill=\"url(#brass)\" stroke=\"#714d32\"/><path d=\"M48 92 25 139h46zm204 0-23 47h46z\" fill=\"none\" class=\"line\"/><path d=\"M22 137h52l-9 9H31zm204 0h52l-9 9h-34z\" fill=\"url(#brass)\" stroke=\"#785334\"/><path d=\"M34 137v-12l6-6 16 2 6 7v9z\" fill=\"#b67554\" stroke=\"#805037\"/><path d=\"M240 137v-10h5v-6h12v6h6v10z\" fill=\"url(#brass)\" stroke=\"#674925\"/></g><circle cx=\"150\" cy=\"91\" r=\"5.4\" fill=\"url(#brass)\" stroke=\"#745333\"/></g></svg></div></div><div class=\"controls\"><label>Reference mass <select><option>35</option><option selected>50</option><option>65</option><option>80</option></select></label></div><output aria-live=\"polite\"></output>";this.done=false;}
+ connectedCallback(){if(!this.done){this.done=true;this.stop=mount(this);}}
+ disconnectedCallback(){if(this.stop)this.stop();}
+}
+if(!customElements.get("kiln-sample-balance"))customElements.define("kiln-sample-balance",Instrument);
