@@ -1,0 +1,18 @@
+const mount=(host)=>{
+const root=host.shadowRoot, q=s=>root.querySelector(s), qa=s=>[...root.querySelectorAll(s)], out=q('output');
+const art=q('.bench img');art.src=new URL('./scene.webp',import.meta.url).href;
+const show=v=>{if(out)out.value=String(v);};
+const emit=detail=>host.dispatchEvent(new CustomEvent('kiln-change',{bubbles:true,composed:true,detail}));
+const on=(selector,event,fn)=>q(selector).addEventListener(event,fn);
+const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
+
+host.style.setProperty('--proof','url("'+art.src+'")');const selects=qa('select');
+const paint=()=>{qa('.plate').forEach((box,i)=>{const n=selects[i].selectedIndex;box.style.setProperty('--x',n%2*100+'%');box.style.setProperty('--y',Math.floor(n/2)*100+'%');});const pair=selects.map(s=>s.value);show(pair.join(' next to '));return pair;};selects.forEach(s=>s.addEventListener('change',()=>emit({pair:paint()})));on('.swap','click',()=>{const [a,b]=selects;[a.selectedIndex,b.selectedIndex]=[b.selectedIndex,a.selectedIndex];emit({pair:paint()});if(!matchMedia('(prefers-reduced-motion: reduce)').matches)qa('.plate').forEach((el,i)=>el.animate([{transform:'translateX('+(i===0?'25%':'-25%')+') rotate('+(i===0?'3':'-3')+'deg)',opacity:.6},{transform:'none',opacity:1}],{duration:430,easing:'cubic-bezier(.2,.77,.3,1)'}));});paint();
+
+};
+class Instrument extends HTMLElement {
+ constructor(){super();this.attachShadow({mode:'open'}).innerHTML="<style>.compare{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.5rem}.compare label{display:grid;min-width:0}*{box-sizing:border-box}:host{display:block;color:#33271f}button,input,select{font:.82rem ui-monospace,monospace;color:inherit;min-height:44px;max-width:100%;accent-color:#89583c}:focus-visible{outline:2px solid #8b452d;outline-offset:2px}.controls{display:flex;gap:.5rem;padding:.65rem 0;flex-wrap:wrap}.controls label{display:flex;align-items:center;gap:.4rem;font:.8rem ui-monospace,monospace}.controls input{flex:1;min-width:4.5rem}output{display:block;padding:.3rem 0;font:.8rem ui-monospace,monospace}.bench{position:relative;margin:0;isolation:isolate;overflow:hidden}.bench>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}@media(prefers-reduced-motion:reduce){*{transition:none!important}}.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem;overflow:visible}.compare .stack{min-width:0;display:grid;gap:.4rem}.compare label{display:grid;gap:.3rem;font:.79rem ui-monospace,monospace}.plate{aspect-ratio:1.5;min-height:0;background-image:var(--proof);background-size:200% 200%;background-position:var(--x,0) var(--y,0);border:1px solid #a89273;box-shadow:2px 4px 7px #60452f63}.swap{background:#f7ead1;border:1px solid #a79176;border-radius:3px;cursor:pointer;padding:.35rem .58rem}</style><div class=\"bench compare\"><img alt=\"\" hidden><div class=\"stack\"><div class=\"plate primary\"></div><label>Primary proof <select class=\"one\"><option>Pass 01</option><option>Pass 02</option><option>Pass 03</option></select></label></div><div class=\"stack\"><div class=\"plate secondary\"></div><label>Secondary proof <select class=\"two\"><option>Pass 01</option><option selected>Pass 02</option><option>Pass 03</option></select></label></div></div><div class=\"controls\"><button class=\"swap\">Swap proofs</button></div><output aria-live=\"polite\"></output>";this.done=false;}
+ connectedCallback(){if(!this.done){this.done=true;this.stop=mount(this);}}
+ disconnectedCallback(){if(this.stop)this.stop();}
+}
+if(!customElements.get("kiln-revision-pair"))customElements.define("kiln-revision-pair",Instrument);
