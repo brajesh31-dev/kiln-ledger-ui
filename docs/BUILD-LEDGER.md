@@ -34,39 +34,39 @@ All instruments are visual UI studies. They do not prescribe ceramic or kiln ope
 | 19 | Gloss Arc | Rotate a tile under a stationary highlight and inspect angle. | Implemented |
 | 20 | Crackle Map | Select neighboring cells and show physically connected groups. | Implemented |
 | 21 | Surface Gauge | Assign a surface rating with a radial meter and documented keyboard increments. | Implemented |
-| 22 | Light Booth | Compare a fixed material under three display illuminants side by side. | Implemented |
+| 22 | Light Booth | Switch a fixed material between three display illuminants in the same booth. | Implemented |
 
 ## III. Process visualizers
 
 | No. | Instrument | Behavior | State |
 |---|---|---|---|
-| 23 | Studio Cycle | Play, pause, restart and scrub an entirely fictional sequence. | Planned |
-| 24 | Phase Bookmarks | Mark and independently remove annotations on a progress strip. | Planned |
-| 25 | Layer Mask | Edit independent non-destructive layer visibility. | Planned |
-| 26 | Test Strip | Set ordered interval boundaries and derive a segmented strip. | Planned |
-| 27 | Sample Balance | Select one of several comparison masses and align the balance. | Planned |
-| 28 | Workbench Queue | Move specimens between studio status columns using accessible actions. | Planned |
-| 29 | Correction Slip | Edit a note with explicit apply/discard and local undo. | Planned |
-| 30 | Edge Profile | Compare rounded, chamfered and square cross-sections with one consistent cutaway. | Planned |
-| 31 | Batch Stamp | Generate consecutive specimen identifiers using a bounded range and preview. | Planned |
-| 32 | Pairing Board | Match sample chips to outlines and surface unmatched items. | Planned |
-| 33 | Tactile Stop | Move through notches with different disabled/valid detents. | Planned |
+| 23 | Studio Cycle | Play, pause, restart and scrub an entirely fictional sequence. | Implemented |
+| 24 | Phase Bookmarks | Mark and independently remove annotations on a progress strip. | Implemented |
+| 25 | Layer Mask | Edit independent non-destructive layer visibility. | Implemented |
+| 26 | Test Strip | Set ordered interval boundaries and derive a segmented strip. | Implemented |
+| 27 | Sample Balance | Select one of several comparison masses and align the balance. | Implemented |
+| 28 | Workbench Queue | Move specimens between studio status columns using accessible actions. | Implemented |
+| 29 | Correction Slip | Edit a note with explicit apply/discard and local undo. | Implemented |
+| 30 | Edge Profile | Compare rounded, chamfered and square cross-sections with one consistent cutaway. | Implemented |
+| 31 | Batch Stamp | Preview a bounded run and stamp each identifier on a reversible ink proof. | Implemented |
+| 32 | Pairing Board | Match sample chips to outlines and surface unmatched items. | Implemented |
+| 33 | Tactile Stop | Move through notches with different disabled/valid detents. | Implemented |
 
 ## IV. Final record and display
 
 | No. | Instrument | Behavior | State |
 |---|---|---|---|
-| 34 | Contact Sheet | Navigate a dense collection with roving tabindex and visible selection. | Planned |
-| 35 | Note Flag | Attach, edit and remove a marker at a normalized coordinate. | Planned |
-| 36 | Finish Card | Bind a visual state to a typed or chosen finish label and reset it. | Planned |
-| 37 | Studio Index | Filter specimen cards by independent chips with an empty state. | Planned |
-| 38 | Date Wheel | Step through dates with wraparound, including month boundaries. | Planned |
-| 39 | Size Nest | Preview inside-fit calculations between two independent masks. | Planned |
-| 40 | Void Counter | Add / subtract visible defect marks in an inspection area. | Planned |
-| 41 | Clasp Frame | Snap sequential latches open and closed, guarding invalid order. | Planned |
-| 42 | Revision Pair | Swap the primary/secondary file and preserve each selection. | Planned |
-| 43 | Archive Ticket | Verify required fields, then expose a copyable plain-text ticket. | Planned |
-| 44 | Edition Wheel | Cycle a circular edition strip with visual and announced wraparound. | Planned |
+| 34 | Contact Sheet | Navigate a dense collection with roving tabindex and visible selection. | Implemented |
+| 35 | Note Flag | Attach, edit and remove a marker at a normalized coordinate. | Implemented |
+| 36 | Finish Card | Bind a visual state to a typed or chosen finish label and reset it. | Implemented |
+| 37 | Studio Index | Filter specimen cards by independent chips with an empty state. | Implemented |
+| 38 | Date Wheel | Step through dates with wraparound, including month boundaries. | Implemented |
+| 39 | Size Nest | Preview inside-fit calculations between two independent masks. | Implemented |
+| 40 | Void Counter | Add / subtract visible defect marks in an inspection area. | Implemented |
+| 41 | Clasp Frame | Snap sequential latches open and closed, guarding invalid order. | Implemented |
+| 42 | Revision Pair | Swap the primary/secondary file and preserve each selection. | Implemented |
+| 43 | Archive Ticket | Validate fields, present a ticket from the drawer, and preserve plain-text copy. | Implemented |
+| 44 | Edition Wheel | Cycle a circular edition strip with visual and announced wraparound. | Implemented |
 
 ## Release gates
 
