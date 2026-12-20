@@ -1,0 +1,9 @@
+{
+  "name": "kiln-ledger-development",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@sparticuz/chromium": "158.0.1",
+    "playwright-core": "1.66.1"
+  }
+}
