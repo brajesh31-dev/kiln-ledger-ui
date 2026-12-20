@@ -1,24 +1,266 @@
 [
-  ["relief-press","Relief Press","Relief","Raise or lower the steel die. The clay impression deepens with pressure."],
-  ["glaze-blend","Glaze Blend","Colour","Mix two visual swatches side by side; the original endpoints stay in view."],
-  ["raking-stand","Raking Stand","Surface","Move the lamp to read the texture from opposite sides."],
-  ["sample-drawer","Sample Drawer","Archive","Open one specimen drawer at a time, and close it as easily."],
-  ["contour-register","Contour Register","Profile","Scrub across the clay section to reveal the measured trace."],
-  ["thickness-caliper","Thickness Caliper","Measurement","Set two jaws independently. They stop when they touch."],
-  ["tile-grid","Tile Grid","Layout","Toggle tiles to calculate the occupied area of a twelve-position bed."],
-  ["stamp-face","Stamp Face","Impression","Pick a die, imprint it into the slab, and undo the last mark."],
-  ["texture-comb","Texture Comb","Surface","Draw scored tracks with the pointer or use arrows and space to pick out marks."],
-  ["specimen-labels","Specimen Labels","Archive","Edit the fields and check how they fit on the finished label."],
-  ["pinboard-order","Pinboard Order","Archive","Move swatch cards up or down to change their display order."],
-  ["split-swatch", "Split Swatch", "Comparison", "Compare incised slip against plain ash by moving a reversible dividing line."],
-  ["surface-loupe", "Surface Loupe", "Inspection", "Drag the lens over the sample, or move it with the four direction controls."],
-  ["speckle-sieve", "Speckle Sieve", "Inspection", "Choose a simulated mesh and count which sizes pass and which are retained."],
-  ["umbra-card", "Umbra Card", "Colour", "Change a gray swatch and compare readable light and dark ink."],
-  ["stripe-register", "Stripe Register", "Alignment", "Slide the red guide across the black reference lines, then snap them into register."],
-  ["patina-ledger", "Patina Ledger", "Archive", "Reorder dated finish samples by shelf order, age, or finish grade."],
-  ["three-way-palette", "Three-Way Palette", "Colour", "Choose any point in the pigment triangle, or increment a single contributor by keyboard."],
-  ["gloss-arc", "Gloss Arc", "Surface", "Tilt the sample and watch the light band travel across its glaze."],
-  ["crackle-map", "Crackle Map", "Inspection", "Toggle cells and find connected crack groups without counting diagonal contacts."],
-  ["surface-gauge", "Surface Gauge", "Measurement", "Set a surface relief rating using a five-stop dial with a visible and spoken label."],
-  ["light-booth", "Light Booth", "Colour", "Compare the same sample under three illustrated lamps and pick a reference."]
+  [
+    "relief-press",
+    "Relief Press",
+    "Relief",
+    "Raise or lower the steel die. The clay impression deepens with pressure."
+  ],
+  [
+    "glaze-blend",
+    "Glaze Blend",
+    "Colour",
+    "Mix two visual swatches side by side; the original endpoints stay in view."
+  ],
+  [
+    "raking-stand",
+    "Raking Stand",
+    "Surface",
+    "Move the lamp to read the texture from opposite sides."
+  ],
+  [
+    "sample-drawer",
+    "Sample Drawer",
+    "Archive",
+    "Open one specimen drawer at a time, and close it as easily."
+  ],
+  [
+    "contour-register",
+    "Contour Register",
+    "Profile",
+    "Scrub across the clay section to reveal the measured trace."
+  ],
+  [
+    "thickness-caliper",
+    "Thickness Caliper",
+    "Measurement",
+    "Set two jaws independently. They stop when they touch."
+  ],
+  [
+    "tile-grid",
+    "Tile Grid",
+    "Layout",
+    "Toggle tiles to calculate the occupied area of a twelve-position bed."
+  ],
+  [
+    "stamp-face",
+    "Stamp Face",
+    "Impression",
+    "Pick a die, imprint it into the slab, and undo the last mark."
+  ],
+  [
+    "texture-comb",
+    "Texture Comb",
+    "Surface",
+    "Draw scored tracks with the pointer or use arrows and space to pick out marks."
+  ],
+  [
+    "specimen-labels",
+    "Specimen Labels",
+    "Archive",
+    "Edit the fields and check how they fit on the finished label."
+  ],
+  [
+    "pinboard-order",
+    "Pinboard Order",
+    "Archive",
+    "Move swatch cards up or down to change their display order."
+  ],
+  [
+    "split-swatch",
+    "Split Swatch",
+    "Comparison",
+    "Compare incised slip against plain ash by moving a reversible dividing line."
+  ],
+  [
+    "surface-loupe",
+    "Surface Loupe",
+    "Inspection",
+    "Drag the lens over the sample, or move it with the four direction controls."
+  ],
+  [
+    "speckle-sieve",
+    "Speckle Sieve",
+    "Inspection",
+    "Choose a simulated mesh and count which sizes pass and which are retained."
+  ],
+  [
+    "umbra-card",
+    "Umbra Card",
+    "Colour",
+    "Change a gray swatch and compare readable light and dark ink."
+  ],
+  [
+    "stripe-register",
+    "Stripe Register",
+    "Alignment",
+    "Slide the red guide across the black reference lines, then snap them into register."
+  ],
+  [
+    "patina-ledger",
+    "Patina Ledger",
+    "Archive",
+    "Reorder dated finish samples by shelf order, age, or finish grade."
+  ],
+  [
+    "three-way-palette",
+    "Three-Way Palette",
+    "Colour",
+    "Choose any point in the pigment triangle, or increment a single contributor by keyboard."
+  ],
+  [
+    "gloss-arc",
+    "Gloss Arc",
+    "Surface",
+    "Tilt the sample and watch the light band travel across its glaze."
+  ],
+  [
+    "crackle-map",
+    "Crackle Map",
+    "Inspection",
+    "Toggle cells and find connected crack groups without counting diagonal contacts."
+  ],
+  [
+    "surface-gauge",
+    "Surface Gauge",
+    "Measurement",
+    "Set a surface relief rating using a five-stop dial with a visible and spoken label."
+  ],
+  [
+    "light-booth",
+    "Light Booth",
+    "Colour",
+    "Compare the same sample under three illustrated lamps and pick a reference."
+  ],
+  [
+    "studio-cycle",
+    "Studio Cycle",
+    "Sequence",
+    "Play, pause or scrub a fictional four-part workshop sequence."
+  ],
+  [
+    "phase-bookmarks",
+    "Phase Bookmarks",
+    "Annotation",
+    "Place independent points on a rail and remove them in any order."
+  ],
+  [
+    "layer-mask",
+    "Layer Mask",
+    "Surface",
+    "Reveal or hide four independent surface layers without affecting the others."
+  ],
+  [
+    "test-strip",
+    "Test Strip",
+    "Measurement",
+    "Shift two ordered boundaries and inspect the resulting segment widths."
+  ],
+  [
+    "sample-balance",
+    "Sample Balance",
+    "Comparison",
+    "Compare a known reference mass against a sample on a moving balance."
+  ],
+  [
+    "workbench-queue",
+    "Workbench Queue",
+    "Sequence",
+    "Move each specimen between the incoming, active, and recorded stations."
+  ],
+  [
+    "correction-slip",
+    "Correction Slip",
+    "Archive",
+    "Save a draft, discard edits, or undo one committed correction."
+  ],
+  [
+    "edge-profile",
+    "Edge Profile",
+    "Profile",
+    "Switch between square, chamfered, and rounded edges in an annotated section."
+  ],
+  [
+    "batch-stamp",
+    "Batch Stamp",
+    "Identification",
+    "Preview a bounded run of consecutive specimen identifiers."
+  ],
+  [
+    "pairing-board",
+    "Pairing Board",
+    "Sequence",
+    "Match three chips to their outlines; incorrect matches leave the board unchanged."
+  ],
+  [
+    "tactile-stop",
+    "Tactile Stop",
+    "Sequence",
+    "Move a latch through four allowed detents and skip a blocked notch."
+  ],
+  [
+    "contact-sheet",
+    "Contact Sheet",
+    "Archive",
+    "Navigate nine specimens with arrow keys and pin the selected sample."
+  ],
+  [
+    "note-flag",
+    "Note Flag",
+    "Annotation",
+    "Save a note at a pointer- or keyboard-entered worksheet coordinate."
+  ],
+  [
+    "finish-card",
+    "Finish Card",
+    "Identification",
+    "Preview matte, satin, or gloss and add a custom specimen label."
+  ],
+  [
+    "studio-index",
+    "Studio Index",
+    "Archive",
+    "Filter a specimen shelf by tone and finish, including empty combinations."
+  ],
+  [
+    "date-wheel",
+    "Date Wheel",
+    "Identification",
+    "Step through a non-leap exhibition year, including month boundaries and annual wraparound."
+  ],
+  [
+    "size-nest",
+    "Size Nest",
+    "Measurement",
+    "Compare two independently sized outlines and get the exact remaining clearance."
+  ],
+  [
+    "void-counter",
+    "Void Counter",
+    "Inspection",
+    "Add inspection marks to a surface and remove them in reverse order."
+  ],
+  [
+    "clasp-frame",
+    "Clasp Frame",
+    "Sequence",
+    "Open three latches in order and close them in reverse."
+  ],
+  [
+    "revision-pair",
+    "Revision Pair",
+    "Comparison",
+    "Select two specimen revisions independently and swap their positions."
+  ],
+  [
+    "archive-ticket",
+    "Archive Ticket",
+    "Identification",
+    "Validate a specimen ID and cabinet before generating a copyable ticket."
+  ],
+  [
+    "edition-wheel",
+    "Edition Wheel",
+    "Identification",
+    "Rotate through seven edition marks in either direction and wrap at the ends."
+  ]
 ]
