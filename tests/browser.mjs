@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
 import { chromium } from 'playwright-core';
 import binary from '@sparticuz/chromium';
+const catalog=JSON.parse(await readFile(new URL('../catalog.json',import.meta.url),'utf8'));
 const browser=await chromium.launch({args:binary.args,executablePath:await binary.executablePath(),headless:true});
 try {
  const page=await browser.newPage({viewport:{width:1170,height:900},reducedMotion:'reduce'});
@@ -71,6 +73,59 @@ try {
  await board.getByRole('button',{name:'Move Blue-grey up'}).press('Enter');
  assert.deepEqual(await board.evaluate(e=>e.order),['Biscuit','River ash','Blue-grey','Red slip']);
  assert.match(await board.locator('output').textContent(),/position 3/);
+
+ const split=page.locator('kiln-split-swatch');
+ await split.getByRole('slider').press('Home');
+ assert.equal(await split.locator('output').textContent(),'0%');
+ await split.getByRole('slider').press('End');
+ assert.equal(await split.evaluate(e=>e.split),100);
+ const loupe=page.locator('kiln-surface-loupe');
+ await loupe.getByRole('button',{name:'Lens up'}).press('Enter');
+ assert.deepEqual(await loupe.evaluate(e=>e.position),{x:50,y:40});
+ await loupe.evaluate(e=>e.moveTo(120,-20));
+ assert.deepEqual(await loupe.evaluate(e=>e.position),{x:92,y:12});
+ const sieve=page.locator('kiln-speckle-sieve');
+ const fine=await sieve.evaluate(e=>e.counts);
+ await sieve.getByRole('combobox').selectOption('6');
+ const coarse=await sieve.evaluate(e=>e.counts);
+ assert.ok(coarse.passed>fine.passed);
+ assert.equal(coarse.passed+coarse.retained,27);
+ const shade=page.locator('kiln-umbra-card');
+ await shade.getByRole('slider').press('Home');
+ assert.equal(await shade.evaluate(e=>e.contrast.ink),'light');
+ await shade.getByRole('slider').press('End');
+ assert.equal(await shade.evaluate(e=>e.contrast.ink),'dark');
+ const stripe=page.locator('kiln-stripe-register');
+ await stripe.getByRole('slider').press('Home');
+ assert.equal(await stripe.locator('output').textContent(),'-14 px');
+ await stripe.getByRole('button',{name:'Snap to register'}).click();
+ assert.deepEqual(await stripe.evaluate(e=>e.alignment),{offset:0,aligned:true});
+
+ const patina=page.locator('kiln-patina-ledger');
+ await patina.getByRole('combobox').selectOption('date');
+ assert.deepEqual(await patina.evaluate(e=>e.records.map(r=>r.id)),['P-014','P-021','P-025','P-042']);
+ const triangle=page.locator('kiln-three-way-palette');
+ await triangle.getByRole('button',{name:'More ash'}).press('Enter');
+ assert.ok((await triangle.evaluate(e=>e.weights))[2]>1/3);
+ await triangle.getByRole('button',{name:'Even blend'}).click();
+ assert.deepEqual(await triangle.evaluate(e=>e.weights),[1/3,1/3,1/3]);
+ const gloss=page.locator('kiln-gloss-arc');
+ await gloss.getByRole('slider').press('End');
+ assert.equal(await gloss.locator('output').textContent(),'48°');
+ assert.notEqual(await gloss.evaluate(e=>e.style.getPropertyValue('--light')),'48%');
+ const crackle=page.locator('kiln-crackle-map');
+ await crackle.getByRole('button',{name:'Clear map'}).click();
+ for(const n of [1,2,8])await crackle.getByRole('button',{name:'Cell '+n,exact:true}).click();
+ assert.deepEqual(await crackle.evaluate(e=>e.groups),[[1,2],[8]]);
+ await crackle.getByRole('button',{name:'Cell 3',exact:true}).click();
+ assert.deepEqual(await crackle.evaluate(e=>e.groups),[[1,2,3,8]]);
+ const gauge=page.locator('kiln-surface-gauge');
+ await gauge.getByRole('slider').press('End');
+ assert.equal(await gauge.getByRole('slider').getAttribute('aria-valuetext'),'Pronounced');
+ const booth=page.locator('kiln-light-booth');
+ await booth.getByRole('radio',{name:'Window'}).check();
+ assert.equal(await booth.evaluate(e=>e.illuminant),'cool');
+ assert.match(await booth.locator('output').textContent(),/Window selected/);
  if(process.env.KILN_SCREENSHOT)await page.screenshot({path:process.env.KILN_SCREENSHOT,fullPage:false,timeout:20000});
  
  assert.deepEqual(errors,[]);
@@ -82,7 +137,7 @@ try {
  assert.equal(await phone.evaluate(()=>document.documentElement.scrollWidth),320);
 
  const links=await page.getByRole('link',{name:/Full preview:/}).evaluateAll(a=>a.map(link=>link.href));
- assert.equal(links.length,11);
+ assert.equal(links.length,catalog.length);
  for(const url of links){
   const res=await fetch(url);assert.equal(res.status,200,url);
   const slug=new URL(url).pathname.split('/').filter(Boolean).at(-1);
@@ -92,6 +147,6 @@ try {
  await stand.goto(links[0],{waitUntil:'load'});
  await stand.getByRole('slider',{name:'Pressure'}).press('End');
  assert.equal(await stand.locator('kiln-relief-press output').textContent(),'100%');
- console.log('11 component interactions and standalone previews, real mobile touch, and 320px no-overflow verified.');
+ console.log(catalog.length+' component interactions and standalone previews, real mobile touch, and 320px no-overflow verified.');
 
 } finally {await browser.close();}
