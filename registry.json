@@ -1,0 +1,635 @@
+{
+  "name": "Kiln Ledger UI",
+  "version": "1.0.0",
+  "umbrella": "@brajesh31-dev/kiln-ledger-ui",
+  "items": [
+    {
+      "name": "relief-press",
+      "title": "Relief Press",
+      "category": "Relief",
+      "description": "Raise or lower the steel die. The clay impression deepens with pressure.",
+      "element": "kiln-relief-press",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/relief-press/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/relief-press/scene.webp",
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/relief-press/scene-mark.webp",
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/relief-press/scene-die.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/relief-press/",
+      "package": "@brajesh31-dev/kiln-relief-press",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/relief-press.json"
+    },
+    {
+      "name": "glaze-blend",
+      "title": "Glaze Blend",
+      "category": "Colour",
+      "description": "Mix two visual swatches side by side; the original endpoints stay in view.",
+      "element": "kiln-glaze-blend",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/glaze-blend/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/glaze-blend/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/glaze-blend/",
+      "package": "@brajesh31-dev/kiln-glaze-blend",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/glaze-blend.json"
+    },
+    {
+      "name": "raking-stand",
+      "title": "Raking Stand",
+      "category": "Surface",
+      "description": "Move the lamp to read the texture from opposite sides.",
+      "element": "kiln-raking-stand",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/raking-stand/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/raking-stand/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/raking-stand/",
+      "package": "@brajesh31-dev/kiln-raking-stand",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/raking-stand.json"
+    },
+    {
+      "name": "sample-drawer",
+      "title": "Sample Drawer",
+      "category": "Archive",
+      "description": "Open one specimen drawer at a time, and close it as easily.",
+      "element": "kiln-sample-drawer",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/sample-drawer/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/sample-drawer/scene.webp",
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/sample-drawer/scene-samples.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/sample-drawer/",
+      "package": "@brajesh31-dev/kiln-sample-drawer",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/sample-drawer.json"
+    },
+    {
+      "name": "contour-register",
+      "title": "Contour Register",
+      "category": "Profile",
+      "description": "Scrub across the clay section to reveal the measured trace.",
+      "element": "kiln-contour-register",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/contour-register/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/contour-register/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/contour-register/",
+      "package": "@brajesh31-dev/kiln-contour-register",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/contour-register.json"
+    },
+    {
+      "name": "thickness-caliper",
+      "title": "Thickness Caliper",
+      "category": "Measurement",
+      "description": "Set two jaws independently. They stop when they touch.",
+      "element": "kiln-thickness-caliper",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/thickness-caliper/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/thickness-caliper/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/thickness-caliper/",
+      "package": "@brajesh31-dev/kiln-thickness-caliper",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/thickness-caliper.json"
+    },
+    {
+      "name": "tile-grid",
+      "title": "Tile Grid",
+      "category": "Layout",
+      "description": "Toggle tiles to calculate the occupied area of a twelve-position bed.",
+      "element": "kiln-tile-grid",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/tile-grid/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/tile-grid/scene.webp",
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/tile-grid/scene-tile.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/tile-grid/",
+      "package": "@brajesh31-dev/kiln-tile-grid",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/tile-grid.json"
+    },
+    {
+      "name": "stamp-face",
+      "title": "Stamp Face",
+      "category": "Impression",
+      "description": "Pick a die, imprint it into the slab, and undo the last mark.",
+      "element": "kiln-stamp-face",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/stamp-face/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/stamp-face/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/stamp-face/",
+      "package": "@brajesh31-dev/kiln-stamp-face",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/stamp-face.json"
+    },
+    {
+      "name": "texture-comb",
+      "title": "Texture Comb",
+      "category": "Surface",
+      "description": "Draw scored tracks with the pointer or use arrows and space to pick out marks.",
+      "element": "kiln-texture-comb",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/texture-comb/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/texture-comb/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/texture-comb/",
+      "package": "@brajesh31-dev/kiln-texture-comb",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/texture-comb.json"
+    },
+    {
+      "name": "specimen-labels",
+      "title": "Specimen Labels",
+      "category": "Archive",
+      "description": "Edit the fields and check how they fit on the finished label.",
+      "element": "kiln-specimen-labels",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/specimen-labels/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/specimen-labels/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/specimen-labels/",
+      "package": "@brajesh31-dev/kiln-specimen-labels",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/specimen-labels.json"
+    },
+    {
+      "name": "pinboard-order",
+      "title": "Pinboard Order",
+      "category": "Archive",
+      "description": "Move swatch cards up or down to change their display order.",
+      "element": "kiln-pinboard-order",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/pinboard-order/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/pinboard-order/scene.webp",
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/pinboard-order/scene-chips.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/pinboard-order/",
+      "package": "@brajesh31-dev/kiln-pinboard-order",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/pinboard-order.json"
+    },
+    {
+      "name": "split-swatch",
+      "title": "Split Swatch",
+      "category": "Comparison",
+      "description": "Compare incised slip against plain ash by moving a reversible dividing line.",
+      "element": "kiln-split-swatch",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/split-swatch/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/split-swatch/scene.webp",
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/split-swatch/scene-incised.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/split-swatch/",
+      "package": "@brajesh31-dev/kiln-split-swatch",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/split-swatch.json"
+    },
+    {
+      "name": "surface-loupe",
+      "title": "Surface Loupe",
+      "category": "Inspection",
+      "description": "Drag the lens over the sample, or move it with the four direction controls.",
+      "element": "kiln-surface-loupe",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/surface-loupe/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/surface-loupe/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/surface-loupe/",
+      "package": "@brajesh31-dev/kiln-surface-loupe",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/surface-loupe.json"
+    },
+    {
+      "name": "speckle-sieve",
+      "title": "Speckle Sieve",
+      "category": "Inspection",
+      "description": "Choose a simulated mesh and count which sizes pass and which are retained.",
+      "element": "kiln-speckle-sieve",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/speckle-sieve/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/speckle-sieve/scene.webp",
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/speckle-sieve/scene-grains.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/speckle-sieve/",
+      "package": "@brajesh31-dev/kiln-speckle-sieve",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/speckle-sieve.json"
+    },
+    {
+      "name": "umbra-card",
+      "title": "Umbra Card",
+      "category": "Colour",
+      "description": "Change a gray swatch and compare readable light and dark ink.",
+      "element": "kiln-umbra-card",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/umbra-card/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/umbra-card/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/umbra-card/",
+      "package": "@brajesh31-dev/kiln-umbra-card",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/umbra-card.json"
+    },
+    {
+      "name": "stripe-register",
+      "title": "Stripe Register",
+      "category": "Alignment",
+      "description": "Slide the red guide across the black reference lines, then snap them into register.",
+      "element": "kiln-stripe-register",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/stripe-register/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/stripe-register/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/stripe-register/",
+      "package": "@brajesh31-dev/kiln-stripe-register",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/stripe-register.json"
+    },
+    {
+      "name": "patina-ledger",
+      "title": "Patina Ledger",
+      "category": "Archive",
+      "description": "Reorder dated finish samples by shelf order, age, or finish grade.",
+      "element": "kiln-patina-ledger",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/patina-ledger/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/patina-ledger/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/patina-ledger/",
+      "package": "@brajesh31-dev/kiln-patina-ledger",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/patina-ledger.json"
+    },
+    {
+      "name": "three-way-palette",
+      "title": "Three-Way Palette",
+      "category": "Colour",
+      "description": "Choose any point in the pigment triangle, or increment a single contributor by keyboard.",
+      "element": "kiln-three-way-palette",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/three-way-palette/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/three-way-palette/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/three-way-palette/",
+      "package": "@brajesh31-dev/kiln-three-way-palette",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/three-way-palette.json"
+    },
+    {
+      "name": "gloss-arc",
+      "title": "Gloss Arc",
+      "category": "Surface",
+      "description": "Tilt the sample and watch the light band travel across its glaze.",
+      "element": "kiln-gloss-arc",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/gloss-arc/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/gloss-arc/scene.webp",
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/gloss-arc/scene-tile.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/gloss-arc/",
+      "package": "@brajesh31-dev/kiln-gloss-arc",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/gloss-arc.json"
+    },
+    {
+      "name": "crackle-map",
+      "title": "Crackle Map",
+      "category": "Inspection",
+      "description": "Toggle cells and find connected crack groups without counting diagonal contacts.",
+      "element": "kiln-crackle-map",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/crackle-map/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/crackle-map/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/crackle-map/",
+      "package": "@brajesh31-dev/kiln-crackle-map",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/crackle-map.json"
+    },
+    {
+      "name": "surface-gauge",
+      "title": "Surface Gauge",
+      "category": "Measurement",
+      "description": "Set a surface relief rating using a five-stop dial with a visible and spoken label.",
+      "element": "kiln-surface-gauge",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/surface-gauge/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/surface-gauge/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/surface-gauge/",
+      "package": "@brajesh31-dev/kiln-surface-gauge",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/surface-gauge.json"
+    },
+    {
+      "name": "light-booth",
+      "title": "Light Booth",
+      "category": "Colour",
+      "description": "Compare the same sample under three illustrated lamps and pick a reference.",
+      "element": "kiln-light-booth",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/light-booth/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/light-booth/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/light-booth/",
+      "package": "@brajesh31-dev/kiln-light-booth",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/light-booth.json"
+    },
+    {
+      "name": "studio-cycle",
+      "title": "Studio Cycle",
+      "category": "Sequence",
+      "description": "Play, pause or scrub a fictional four-part workshop sequence.",
+      "element": "kiln-studio-cycle",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/studio-cycle/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/studio-cycle/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/studio-cycle/",
+      "package": "@brajesh31-dev/kiln-studio-cycle",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/studio-cycle.json"
+    },
+    {
+      "name": "phase-bookmarks",
+      "title": "Phase Bookmarks",
+      "category": "Annotation",
+      "description": "Place independent points on a rail and remove them in any order.",
+      "element": "kiln-phase-bookmarks",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/phase-bookmarks/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/phase-bookmarks/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/phase-bookmarks/",
+      "package": "@brajesh31-dev/kiln-phase-bookmarks",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/phase-bookmarks.json"
+    },
+    {
+      "name": "layer-mask",
+      "title": "Layer Mask",
+      "category": "Surface",
+      "description": "Reveal or hide four independent surface layers without affecting the others.",
+      "element": "kiln-layer-mask",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/layer-mask/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/layer-mask/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/layer-mask/",
+      "package": "@brajesh31-dev/kiln-layer-mask",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/layer-mask.json"
+    },
+    {
+      "name": "test-strip",
+      "title": "Test Strip",
+      "category": "Measurement",
+      "description": "Shift two ordered boundaries and inspect the resulting segment widths.",
+      "element": "kiln-test-strip",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/test-strip/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/test-strip/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/test-strip/",
+      "package": "@brajesh31-dev/kiln-test-strip",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/test-strip.json"
+    },
+    {
+      "name": "sample-balance",
+      "title": "Sample Balance",
+      "category": "Comparison",
+      "description": "Compare a known reference mass against a sample on a moving balance.",
+      "element": "kiln-sample-balance",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/sample-balance/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/sample-balance/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/sample-balance/",
+      "package": "@brajesh31-dev/kiln-sample-balance",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/sample-balance.json"
+    },
+    {
+      "name": "workbench-queue",
+      "title": "Workbench Queue",
+      "category": "Sequence",
+      "description": "Move each specimen between the incoming, active, and recorded stations.",
+      "element": "kiln-workbench-queue",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/workbench-queue/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/workbench-queue/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/workbench-queue/",
+      "package": "@brajesh31-dev/kiln-workbench-queue",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/workbench-queue.json"
+    },
+    {
+      "name": "correction-slip",
+      "title": "Correction Slip",
+      "category": "Archive",
+      "description": "Save a draft, discard edits, or undo one committed correction.",
+      "element": "kiln-correction-slip",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/correction-slip/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/correction-slip/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/correction-slip/",
+      "package": "@brajesh31-dev/kiln-correction-slip",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/correction-slip.json"
+    },
+    {
+      "name": "edge-profile",
+      "title": "Edge Profile",
+      "category": "Profile",
+      "description": "Switch between square, chamfered, and rounded edges in an annotated section.",
+      "element": "kiln-edge-profile",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/edge-profile/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/edge-profile/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/edge-profile/",
+      "package": "@brajesh31-dev/kiln-edge-profile",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/edge-profile.json"
+    },
+    {
+      "name": "batch-stamp",
+      "title": "Batch Stamp",
+      "category": "Identification",
+      "description": "Preview a bounded run of consecutive specimen identifiers.",
+      "element": "kiln-batch-stamp",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/batch-stamp/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/batch-stamp/scene.webp",
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/batch-stamp/scene-head.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/batch-stamp/",
+      "package": "@brajesh31-dev/kiln-batch-stamp",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/batch-stamp.json"
+    },
+    {
+      "name": "pairing-board",
+      "title": "Pairing Board",
+      "category": "Sequence",
+      "description": "Match three chips to their outlines; incorrect matches leave the board unchanged.",
+      "element": "kiln-pairing-board",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/pairing-board/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/pairing-board/scene.webp",
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/pairing-board/scene-chips.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/pairing-board/",
+      "package": "@brajesh31-dev/kiln-pairing-board",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/pairing-board.json"
+    },
+    {
+      "name": "tactile-stop",
+      "title": "Tactile Stop",
+      "category": "Sequence",
+      "description": "Move a latch through four allowed detents and skip a blocked notch.",
+      "element": "kiln-tactile-stop",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/tactile-stop/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/tactile-stop/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/tactile-stop/",
+      "package": "@brajesh31-dev/kiln-tactile-stop",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/tactile-stop.json"
+    },
+    {
+      "name": "contact-sheet",
+      "title": "Contact Sheet",
+      "category": "Archive",
+      "description": "Navigate nine specimens with arrow keys and pin the selected sample.",
+      "element": "kiln-contact-sheet",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/contact-sheet/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/contact-sheet/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/contact-sheet/",
+      "package": "@brajesh31-dev/kiln-contact-sheet",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/contact-sheet.json"
+    },
+    {
+      "name": "note-flag",
+      "title": "Note Flag",
+      "category": "Annotation",
+      "description": "Save a note at a pointer- or keyboard-entered worksheet coordinate.",
+      "element": "kiln-note-flag",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/note-flag/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/note-flag/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/note-flag/",
+      "package": "@brajesh31-dev/kiln-note-flag",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/note-flag.json"
+    },
+    {
+      "name": "finish-card",
+      "title": "Finish Card",
+      "category": "Identification",
+      "description": "Preview matte, satin, or gloss and add a custom specimen label.",
+      "element": "kiln-finish-card",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/finish-card/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/finish-card/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/finish-card/",
+      "package": "@brajesh31-dev/kiln-finish-card",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/finish-card.json"
+    },
+    {
+      "name": "studio-index",
+      "title": "Studio Index",
+      "category": "Archive",
+      "description": "Filter a specimen shelf by tone and finish, including empty combinations.",
+      "element": "kiln-studio-index",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/studio-index/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/studio-index/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/studio-index/",
+      "package": "@brajesh31-dev/kiln-studio-index",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/studio-index.json"
+    },
+    {
+      "name": "date-wheel",
+      "title": "Date Wheel",
+      "category": "Identification",
+      "description": "Step through a non-leap exhibition year, including month boundaries and annual wraparound.",
+      "element": "kiln-date-wheel",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/date-wheel/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/date-wheel/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/date-wheel/",
+      "package": "@brajesh31-dev/kiln-date-wheel",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/date-wheel.json"
+    },
+    {
+      "name": "size-nest",
+      "title": "Size Nest",
+      "category": "Measurement",
+      "description": "Compare two independently sized outlines and get the exact remaining clearance.",
+      "element": "kiln-size-nest",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/size-nest/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/size-nest/scene.webp",
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/size-nest/scene-piece.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/size-nest/",
+      "package": "@brajesh31-dev/kiln-size-nest",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/size-nest.json"
+    },
+    {
+      "name": "void-counter",
+      "title": "Void Counter",
+      "category": "Inspection",
+      "description": "Add inspection marks to a surface and remove them in reverse order.",
+      "element": "kiln-void-counter",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/void-counter/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/void-counter/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/void-counter/",
+      "package": "@brajesh31-dev/kiln-void-counter",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/void-counter.json"
+    },
+    {
+      "name": "clasp-frame",
+      "title": "Clasp Frame",
+      "category": "Sequence",
+      "description": "Open three latches in order and close them in reverse.",
+      "element": "kiln-clasp-frame",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/clasp-frame/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/clasp-frame/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/clasp-frame/",
+      "package": "@brajesh31-dev/kiln-clasp-frame",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/clasp-frame.json"
+    },
+    {
+      "name": "revision-pair",
+      "title": "Revision Pair",
+      "category": "Comparison",
+      "description": "Select two specimen revisions independently and swap their positions.",
+      "element": "kiln-revision-pair",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/revision-pair/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/revision-pair/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/revision-pair/",
+      "package": "@brajesh31-dev/kiln-revision-pair",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/revision-pair.json"
+    },
+    {
+      "name": "archive-ticket",
+      "title": "Archive Ticket",
+      "category": "Identification",
+      "description": "Validate a specimen ID and cabinet before generating a copyable ticket.",
+      "element": "kiln-archive-ticket",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/archive-ticket/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/archive-ticket/scene.webp",
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/archive-ticket/scene-ticket.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/archive-ticket/",
+      "package": "@brajesh31-dev/kiln-archive-ticket",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/archive-ticket.json"
+    },
+    {
+      "name": "edition-wheel",
+      "title": "Edition Wheel",
+      "category": "Identification",
+      "description": "Rotate through seven edition marks in either direction and wrap at the ends.",
+      "element": "kiln-edition-wheel",
+      "source": "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/edition-wheel/index.js",
+      "assets": [
+        "https://cdn.jsdelivr.net/gh/brajesh31-dev/kiln-ledger-ui@v1.0.0/edition-wheel/scene.webp"
+      ],
+      "preview": "https://brajesh31-dev.github.io/kiln-ledger-ui/edition-wheel/",
+      "package": "@brajesh31-dev/kiln-edition-wheel",
+      "registry": "https://brajesh31-dev.github.io/kiln-ledger-ui/r/edition-wheel.json"
+    }
+  ]
+}
