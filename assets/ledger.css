@@ -1,0 +1,12 @@
+*{box-sizing:border-box}body{margin:0;background:#f3eee3;color:#28221e;font:1rem/1.6 Georgia,serif}
+main{width:min(100% - 2rem,61rem);margin:auto}.mast{display:flex;justify-content:space-between;gap:1rem;margin-top:2rem;padding-block:.7rem;border-block:1px solid #a99b89}.kicker,.meta,.mast{font:.72rem/1.5 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase}.accent{color:#8e3727}
+h1{font-size:clamp(3.5rem,11vw,8.5rem);letter-spacing:-.095em;line-height:.86;font-weight:400;margin:2.5rem 0 1.25rem}
+.intro{font-size:1.16rem;max-width:44ch;margin:0 0 3rem}
+.sheet{border-top:2px solid;background:#faf6eb;padding:1.15rem clamp(.8rem,3vw,2rem) .25rem;margin-bottom:2rem}
+.meta{display:flex;justify-content:space-between;gap:1rem}.sheet h2{font-size:2.1rem;font-weight:400;letter-spacing:-.04em;margin:.25rem 0}.sheet p{margin:.25rem 0 1rem}
+a{color:#8e3727;text-underline-offset:3px}
+.links{border-top:1px solid #d4c7b4;padding:.85rem 0;margin-top:.3rem;font:.76rem ui-monospace,monospace;display:flex;gap:1rem;flex-wrap:wrap}
+.links a{padding:.25rem 0}
+footer{border-top:1px solid #a99b89;margin:3rem 0 1.5rem;padding-top:.6rem}
+:focus-visible{outline:2px solid #8e3727;outline-offset:3px}
+.full h1{font-size:clamp(3rem,9vw,6rem);letter-spacing:-.075em}
