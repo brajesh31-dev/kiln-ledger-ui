@@ -4,17 +4,21 @@ export class KilnUmbraCard extends HTMLElement {
   super();
   this.attachShadow({mode:'open'}).innerHTML=`
   <style>
-  :host{display:block;--value:#b5b5b5;--ink:#252525}*{box-sizing:border-box}
-  .card{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid #746c5e;border-radius:4px;overflow:hidden;text-align:center}
-  .shade,.ref{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.6rem;min-height:12rem;padding:.5rem}
-  .shade{background:var(--value);color:var(--ink)}.ref{background:#fafafa;color:#252525}
-  strong{font:clamp(1rem,5vw,2.4rem) Georgia,serif}small{font:.7rem ui-monospace,monospace}
-  .inputs{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:.5rem;padding:.7rem 0;font:.8rem ui-monospace,monospace}
-  input{width:100%;min-height:44px;accent-color:#705b4a}output{grid-column:1/-1}
-  :focus-visible{outline:2px solid #863b25;outline-offset:2px}
+  :host{display:block;--value:#b5b5b5;--ink:#252525;color:#382b21}*{box-sizing:border-box}
+  figure{position:relative;margin:0;isolation:isolate;aspect-ratio:3/2;background:#996e48}
+  figure>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+  .card{position:absolute;left:20%;right:10%;top:21%;bottom:18%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));text-align:center;gap:5%}
+  .shade,.ref{display:grid;align-content:center;justify-items:center;min-width:0;gap:.35rem}
+  .shade{background:var(--value);color:var(--ink);box-shadow:inset 0 0 0 1px #46382432;clip-path:polygon(1% 1%,99% 0,100% 98%,0 100%)}
+  .ref{color:#252525;position:relative}.ref::before{content:'';position:absolute;inset:.75rem 0;border-left:1px solid #94775569;pointer-events:none}
+  strong{font:clamp(1.35rem,7vw,4.2rem)/1.05 Georgia,serif;letter-spacing:-.08em}small{font:.82rem/1.3 ui-monospace,monospace;letter-spacing:.045em;overflow-wrap:anywhere}
+  .inputs{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:.52rem;padding:.7rem 0;font:.83rem ui-monospace,monospace}
+  input{width:100%;min-height:44px;accent-color:#705b4a;margin:0}output{grid-column:1/-1}
+  :focus-visible{outline:3px solid #863b25;outline-offset:2px}
   </style>
-  <div class="card" aria-hidden="true"><div class="shade"><strong>Aa</strong><small>TEST SHADE</small></div><div class="ref"><strong>Aa</strong><small>PAPER REFERENCE</small></div></div>
+  <figure aria-hidden="true"><img alt=""><div class="card"><div class="shade"><strong>Aa</strong><small>TEST SHADE</small></div><div class="ref"><strong>Aa</strong><small>REFERENCE</small></div></div></figure>
   <div class="inputs"><label for="shade">Gray value</label><input id="shade" type="range" min="0" max="255" value="181"><output for="shade" aria-live="polite"></output></div>`;
+  this.shadowRoot.querySelector('img').src=new URL('./scene.webp',import.meta.url).href;
   this.field=this.shadowRoot.querySelector('input');this.field.addEventListener('input',()=>{
    this.#draw();this.dispatchEvent(new CustomEvent('kiln-input',{bubbles:true,composed:true,detail:this.contrast}));
   });
