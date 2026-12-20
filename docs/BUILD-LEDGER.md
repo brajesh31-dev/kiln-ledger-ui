@@ -24,17 +24,17 @@ All instruments are visual UI studies. They do not prescribe ceramic or kiln ope
 
 | No. | Instrument | Behavior | State |
 |---|---|---|---|
-| 12 | Split Swatch | Reveal either treatment through a directional split. | Planned |
-| 13 | Surface Loupe | Inspect a bounded surface section under a movable lens. | Planned |
-| 14 | Speckle Sieve | Select a size band and show which flecks pass through. | Planned |
-| 15 | Umbra Card | Change shade and inspect contrast values against a static reference. | Planned |
-| 16 | Stripe Register | Offset two marks and snap them into apparent alignment. | Planned |
-| 17 | Patina Ledger | Arrange dated variation cards chronologically by a sortable key. | Planned |
-| 18 | Three-Way Palette | Balance three pigments on a triangular control with keyboard equivalence. | Planned |
-| 19 | Gloss Arc | Rotate a tile under a stationary highlight and inspect angle. | Planned |
-| 20 | Crackle Map | Select neighboring cells and show physically connected groups. | Planned |
-| 21 | Surface Gauge | Assign a surface rating with a radial meter and documented keyboard increments. | Planned |
-| 22 | Light Booth | Compare a fixed material under three display illuminants side by side. | Planned |
+| 12 | Split Swatch | Reveal either treatment through a directional split. | Implemented |
+| 13 | Surface Loupe | Inspect a bounded surface section under a movable lens. | Implemented |
+| 14 | Speckle Sieve | Select a size band and show which flecks pass through. | Implemented |
+| 15 | Umbra Card | Change shade and inspect contrast values against a static reference. | Implemented |
+| 16 | Stripe Register | Offset two marks and snap them into apparent alignment. | Implemented |
+| 17 | Patina Ledger | Arrange dated variation cards chronologically by a sortable key. | Implemented |
+| 18 | Three-Way Palette | Balance three pigments on a triangular control with keyboard equivalence. | Implemented |
+| 19 | Gloss Arc | Rotate a tile under a stationary highlight and inspect angle. | Implemented |
+| 20 | Crackle Map | Select neighboring cells and show physically connected groups. | Implemented |
+| 21 | Surface Gauge | Assign a surface rating with a radial meter and documented keyboard increments. | Implemented |
+| 22 | Light Booth | Compare a fixed material under three display illuminants side by side. | Implemented |
 
 ## III. Process visualizers
 
