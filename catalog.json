@@ -1,0 +1,13 @@
+[
+  ["relief-press","Relief Press","Relief","Raise or lower the steel die. The clay impression deepens with pressure."],
+  ["glaze-blend","Glaze Blend","Colour","Mix two visual swatches side by side; the original endpoints stay in view."],
+  ["raking-stand","Raking Stand","Surface","Move the lamp to read the texture from opposite sides."],
+  ["sample-drawer","Sample Drawer","Archive","Open one specimen drawer at a time, and close it as easily."],
+  ["contour-register","Contour Register","Profile","Scrub across the clay section to reveal the measured trace."],
+  ["thickness-caliper","Thickness Caliper","Measurement","Set two jaws independently. They stop when they touch."],
+  ["tile-grid","Tile Grid","Layout","Toggle tiles to calculate the occupied area of a twelve-position bed."],
+  ["stamp-face","Stamp Face","Impression","Pick a die, imprint it into the slab, and undo the last mark."],
+  ["texture-comb","Texture Comb","Surface","Draw scored tracks with the pointer or use arrows and space to pick out marks."],
+  ["specimen-labels","Specimen Labels","Archive","Edit the fields and check how they fit on the finished label."],
+  ["pinboard-order","Pinboard Order","Archive","Move swatch cards up or down to change their display order."]
+]
