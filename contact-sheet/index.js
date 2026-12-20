@@ -1,0 +1,20 @@
+const mount=(host)=>{
+const root=host.shadowRoot, q=s=>root.querySelector(s), qa=s=>[...root.querySelectorAll(s)], out=q('output');
+const art=q('.bench img');art.src=new URL('./scene.webp',import.meta.url).href;
+const show=v=>{if(out)out.value=String(v);};
+const emit=detail=>host.dispatchEvent(new CustomEvent('kiln-change',{bubbles:true,composed:true,detail}));
+const on=(selector,event,fn)=>q(selector).addEventListener(event,fn);
+const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
+
+const names=['Ochre','Chalk','Cobalt','Rust','Oxblood','Seafoam','Charcoal','Smoke','Salt'],tones=['#92a493','#c68f7c','#c6b69b','#be9361','#aa6d53','#a19d86','#e2cfad','#8f9775','#bc895d'];let current=0,selected=0;
+q('.sheet').innerHTML=names.map((n,i)=>'<button class="sample" style="--tone:'+tones[i]+'" tabindex="'+(i===0?0:-1)+'" aria-label="P-34'+String.fromCharCode(65+i)+' '+n+'"><span>'+n+'</span></button>').join('');
+const cells=qa('button'),paint=()=>{cells.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===selected)));show('P-34'+String.fromCharCode(65+selected)+' · '+names[selected]);};
+cells.forEach((b,i)=>{b.addEventListener('focus',()=>{cells[current].tabIndex=-1;current=i;cells[i].tabIndex=0;});b.addEventListener('click',()=>{selected=i;paint();emit({position:i,name:names[i]});});b.addEventListener('keydown',e=>{const step={ArrowLeft:-1,ArrowRight:1,ArrowUp:-3,ArrowDown:3}[e.key];const k=e.key==='Home'?0:e.key==='End'?8:step===undefined?null:clamp(current+step,0,8);if(k!==null){e.preventDefault();cells[k].focus();}});});paint();
+
+};
+class Instrument extends HTMLElement {
+ constructor(){super();this.attachShadow({mode:'open'}).innerHTML="<style>.sheet{grid-template-columns:repeat(3,minmax(0,1fr))}.sheet button{min-height:3.45rem}.sheet button[aria-pressed=true]{outline:2px solid #f1d8ac;outline-offset:1px}*{box-sizing:border-box}:host{display:block;color:#33271f}button,input,select{font:.82rem ui-monospace,monospace;color:inherit;min-height:44px;max-width:100%;accent-color:#89583c}:focus-visible{outline:2px solid #8b452d;outline-offset:2px}.controls{display:flex;gap:.5rem;padding:.65rem 0;flex-wrap:wrap}.controls label{display:flex;align-items:center;gap:.4rem;font:.8rem ui-monospace,monospace}.controls input{flex:1;min-width:4.5rem}output{display:block;padding:.3rem 0;font:.8rem ui-monospace,monospace}.bench{position:relative;margin:0;isolation:isolate;overflow:hidden}.bench>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}@media(prefers-reduced-motion:reduce){*{transition:none!important}}.bench{aspect-ratio:1;max-width:40rem;margin-inline:auto;background:#a89476}.sheet{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:0}.sheet button{min-height:44px;width:100%;position:relative;align-content:end;text-align:left;border:1px solid #bbab98a0;background:#100d0900;color:#fff9e7;padding:.25rem .32rem;cursor:pointer;text-shadow:0 1px 2px black}.sheet button[aria-pressed=true]{z-index:1;box-shadow:inset 0 0 0 3px #f8e6b8,inset 0 0 0 5px #432b1d}.sheet button[aria-pressed=true]::after{content:'';width:9px;height:9px;position:absolute;right:8%;top:8%;background:radial-gradient(circle at 35% 35%,#edbb83,#744122);border-radius:50%;box-shadow:1px 2px 2px #35261f}.sheet button span{display:inline-block;background:#33271dc7;color:#fff5df;padding:.11rem .24rem;border-radius:2px;font:.73rem ui-monospace,monospace}.sheet button:focus-visible{outline-offset:-5px;z-index:2}</style><div class=\"bench\"><img aria-hidden=\"true\" alt=\"\"><div class=\"cardgrid sheet\" role=\"group\" aria-label=\"Specimen sheet: arrows move, Enter selects\"></div></div><output aria-live=\"polite\"></output>";this.done=false;}
+ connectedCallback(){if(!this.done){this.done=true;this.stop=mount(this);}}
+ disconnectedCallback(){if(this.stop)this.stop();}
+}
+if(!customElements.get("kiln-contact-sheet"))customElements.define("kiln-contact-sheet",Instrument);
