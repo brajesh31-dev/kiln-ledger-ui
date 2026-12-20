@@ -9,5 +9,16 @@
   ["stamp-face","Stamp Face","Impression","Pick a die, imprint it into the slab, and undo the last mark."],
   ["texture-comb","Texture Comb","Surface","Draw scored tracks with the pointer or use arrows and space to pick out marks."],
   ["specimen-labels","Specimen Labels","Archive","Edit the fields and check how they fit on the finished label."],
-  ["pinboard-order","Pinboard Order","Archive","Move swatch cards up or down to change their display order."]
+  ["pinboard-order","Pinboard Order","Archive","Move swatch cards up or down to change their display order."],
+  ["split-swatch", "Split Swatch", "Comparison", "Compare incised slip against plain ash by moving a reversible dividing line."],
+  ["surface-loupe", "Surface Loupe", "Inspection", "Drag the lens over the sample, or move it with the four direction controls."],
+  ["speckle-sieve", "Speckle Sieve", "Inspection", "Choose a simulated mesh and count which sizes pass and which are retained."],
+  ["umbra-card", "Umbra Card", "Colour", "Change a gray swatch and compare readable light and dark ink."],
+  ["stripe-register", "Stripe Register", "Alignment", "Slide the red guide across the black reference lines, then snap them into register."],
+  ["patina-ledger", "Patina Ledger", "Archive", "Reorder dated finish samples by shelf order, age, or finish grade."],
+  ["three-way-palette", "Three-Way Palette", "Colour", "Choose any point in the pigment triangle, or increment a single contributor by keyboard."],
+  ["gloss-arc", "Gloss Arc", "Surface", "Tilt the sample and watch the light band travel across its glaze."],
+  ["crackle-map", "Crackle Map", "Inspection", "Toggle cells and find connected crack groups without counting diagonal contacts."],
+  ["surface-gauge", "Surface Gauge", "Measurement", "Set a surface relief rating using a five-stop dial with a visible and spoken label."],
+  ["light-booth", "Light Booth", "Colour", "Compare the same sample under three illustrated lamps and pick a reference."]
 ]
