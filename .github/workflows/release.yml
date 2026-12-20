@@ -78,3 +78,30 @@ jobs:
             test "$verified" = "$integrity"
             printf 'verified %s@%s %s\n' "$name" "$ver" "$verified"
           done < <(jq -r '.[]|[.name,.version,.filename,.integrity]|@tsv' pack-manifest.json)
+
+      - name: Remove only the two reviewed and merged work branches
+        run: |
+          set -euo pipefail
+          cleanup() {
+            local number="$1" branch="$2" expected="$3" tmp
+            tmp="$(mktemp)"
+            if ! gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/$branch" >"$tmp" 2>"$tmp.err"; then
+              if grep -q 'HTTP 404' "$tmp.err"; then return 0; fi
+              cat "$tmp.err" >&2
+              return 1
+            fi
+            if [[ "$(jq -er '.object.sha' "$tmp")" != "$expected" ]]; then
+              echo "::warning::Retaining $branch because its tip changed"; return 0
+            fi
+            gh api "repos/$GITHUB_REPOSITORY/pulls/$number" | jq -e --arg branch "$branch" --arg expected "$expected" --arg repo "$GITHUB_REPOSITORY" '.merged and .base.ref=="main" and .head.ref==$branch and .head.sha==$expected and .head.repo.full_name==$repo'
+            if ! gh api -X GET "repos/$GITHUB_REPOSITORY/pulls" -f state=open -f "head=${GITHUB_REPOSITORY_OWNER}:$branch" | jq -e 'length==0'; then
+              echo "::warning::Retaining $branch because an open PR uses it or status could not be checked"; return 0
+            fi
+            if [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/$branch" --jq '.object.sha')" != "$expected" ]]; then
+              echo "::warning::Retaining $branch after a concurrent update"; return 0
+            fi
+            gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$branch" --silent
+            echo "Removed verified merged branch $branch"
+          }
+          cleanup 1 color-and-surface 6efc3e76b4616569ce78cab64a6f7f45f5337b07
+          cleanup 2 kiln-studio-art-and-motion 8c2990844998908a2b31076485880121760c7cb6
